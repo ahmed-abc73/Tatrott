@@ -1,0 +1,6 @@
+.env
+vendor/
+test_log.txt
+test_bd.php
+composer.lock
+sampled_train/
